@@ -1,6 +1,6 @@
 cask "airbridge" do
-  version "3.6.1"
-  sha256 "a62f33159a6bb7162e15a7b047c7fb932a9f74209f57dcbbda3a727fe349f96f"
+  version "3.6.2"
+  sha256 "e741e5bef4c6a3fdde805d9923e48fb6760ab8fda9c545ebc4d36ce47ef6615c"
 
   url "https://github.com/ShazanZaidii/AirBridge/releases/download/v#{version}/AirBridge-macOS.dmg"
   name "AirBridge"
